@@ -252,6 +252,7 @@ class Worker(QObject):
                 # (Optionally:) Case Comments:
                 # XXX
                 # Cause:
+                # Resolution:
                 # Email Communication History:
                 # XXX
                 prompt = f"Description:\n"
